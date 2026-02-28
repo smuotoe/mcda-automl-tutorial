@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Claude Code
+.claude/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Node
+node_modules/
+
+# AutoGluon
+AutogluonModels/
+
+# Tests
+tests/
+
+# Quiz answers
+exercises/automl-quiz.txt

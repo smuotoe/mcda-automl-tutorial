@@ -1,0 +1,14 @@
+{
+  "name": "mcda-automl-tutorial",
+  "private": true,
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export-pdf": "slidev export --output automl-lecture.pdf"
+  },
+  "dependencies": {
+    "@slidev/cli": "^0.48.0",
+    "@slidev/theme-default": "latest",
+    "playwright-chromium": "^1.45.0"
+  }
+}
